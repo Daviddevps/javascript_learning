@@ -32,7 +32,7 @@ console.log(age)
 // else{
 //     console.log("you are not eligble")
 // }
-age1 = 20
+age1 = 10
 age2 = 32
 if (age1 > age2){
     console.log("you are eligible")
@@ -44,7 +44,7 @@ else{
 if (age1 > 50){
     console.log("you are qualified")
 }
-else if(age1 <= 35 ){
+else if(age1 <= 9 ){
     console.log("you almost qualified ")
 }
 else{

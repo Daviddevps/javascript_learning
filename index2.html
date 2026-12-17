@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+   <script>
+    function greetUser(user,first,last){
+    const username = user;
+    let fullname = fullName(first,last);
+    console.log("Your username is " + username);
+    console.log("Welcome, " + fullname);
+
+}
+function fullName(first, last){
+    const fullname = first + " " + last;
+    return fullname
+
+
+}
+// fullName('james', 'john')
+greetUser('Mary', 'David', 'Anna')
+   </script> 
+</body>
+</html>

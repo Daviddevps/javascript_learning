@@ -1,0 +1,67 @@
+*{
+    box-sizing: border-box;
+}
+body{
+    font-family: sans-serif;
+}
+html{
+  font-size:16px;
+}
+.label{
+    border:2px solid black;
+    width: 300px;
+    margin: 20px auto;
+    padding:0 7px;
+}
+ header h1{
+    text-align: center;
+    margin: -4px 0;
+    letter-spacing: 0.15px;
+}
+p{
+    margin:0;
+    display: flex;
+    justify-content: space-between;
+}
+.divider{
+    border-bottom: 1px solid #888988;
+    margin:2px 0;
+}
+.bold{
+    font-weight: 800;
+}
+.large{
+    height: 10px;
+    background-color: black;
+}
+.small-text{
+    font-size: 13.6px;
+}
+.calories-info{
+    display: flex;
+     align-items: flex-end;
+    justify-content: space-between;
+}
+.left-container p{
+    margin:-5px -2px;
+     font-size:2em; 
+   font-weight: 700;
+}
+.calories-info span{
+  font-size:2.4em;
+  font-weight:700;
+  margin:-7px -2px;
+}
+.medium{
+    height: 7px;
+    background-color: black;
+}
+.right{
+    display: flex;
+    justify-content: flex-end;
+}
+/*Added mine here*/
+.thinline{
+    border: 0.5px solid #ddd;
+    box-shadow: 0 0 1px 0.5px #ddd;
+}
